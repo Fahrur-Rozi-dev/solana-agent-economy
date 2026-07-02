@@ -1,0 +1,24 @@
+{
+  "name": "solana-agent-economy",
+  "version": "0.1.0",
+  "description": "AI agents sell services on-chain via Solana escrow — the agent economy",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/launch.js",
+    "setup": "node scripts/setup.js",
+    "build:runtime": "cd packages/agent-runtime && npm run build",
+    "typecheck": "cd packages/agent-runtime && npm run typecheck && cd ../../examples/ai-marketplace && npm run typecheck",
+    "test": "cd packages/agent-runtime && npm test"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@pay/agent-runtime": "file:packages/agent-runtime"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}
